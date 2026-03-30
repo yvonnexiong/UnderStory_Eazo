@@ -1,0 +1,47 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --ink: #3D1B11;
+  --paper: #F3EFE6;
+  --terracotta: #C96A4B;
+  --yellow: #F5BE00;
+  --blue: #7EACBA;
+  --green: #9CB48A;
+}
+
+* {
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+
+html, body, #root {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  min-height: 100svh;
+  background: var(--paper);
+  font-family: 'Fredoka', sans-serif;
+  color: var(--ink);
+  overflow-x: hidden;
+}
+
+.cardboard-shadow {
+  box-shadow: 4px 4px 0px #3D1B11;
+}
+
+.cardboard-shadow-sm {
+  box-shadow: 2px 2px 0px #3D1B11;
+}
+
+@keyframes shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+.skeleton-shimmer {
+  background: linear-gradient(90deg, #E5D5C1 25%, #F0E6D6 50%, #E5D5C1 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.8s infinite;
+}
